@@ -30,7 +30,7 @@
     {
       "id": "dt1-c-006",
       "cat": "conversation",
-      "text": "What's a trend right now you think is dumb?"
+      "text": "What's a trend everyone's into that you're not? What are you into instead?"
     },
     {
       "id": "dt1-c-007",
@@ -130,7 +130,7 @@
     {
       "id": "dt1-c-026",
       "cat": "conversation",
-      "text": "What's a class you'd delete?"
+      "text": "If you could design one school day from scratch, what would it look like?"
     },
     {
       "id": "dt1-c-027",
@@ -150,12 +150,12 @@
     {
       "id": "dt1-c-030",
       "cat": "conversation",
-      "text": "What's a memory of us together that you actually liked?"
+      "text": "What's a memory of us together that you really liked?"
     },
     {
       "id": "dt1-c-031",
       "cat": "conversation",
-      "text": "What's something you used to love that you don't anymore?"
+      "text": "What's something you loved when you were little that you still kind of love?"
     },
     {
       "id": "dt1-c-032",
@@ -265,7 +265,7 @@
     {
       "id": "dt1-c-053",
       "cat": "conversation",
-      "text": "Who's the strictest teacher you've had? The coolest?"
+      "text": "Who's the coolest teacher you've ever had? What made them cool?"
     },
     {
       "id": "dt1-c-054",
@@ -285,7 +285,7 @@
     {
       "id": "dt1-c-057",
       "cat": "conversation",
-      "text": "What's a place at school you actually like being in?"
+      "text": "What's your favorite spot at school?"
     },
     {
       "id": "dt1-c-058",
@@ -335,12 +335,12 @@
     {
       "id": "dt1-r-001",
       "cat": "realtalk",
-      "text": "What's something most adults get wrong about your age?"
+      "text": "What do you wish adults understood about being your age?"
     },
     {
       "id": "dt1-r-002",
       "cat": "realtalk",
-      "text": "What's something most kids your age get wrong about adults?"
+      "text": "What's something you understand about adults that most kids your age don't?"
     },
     {
       "id": "dt1-r-003",
@@ -360,7 +360,7 @@
     {
       "id": "dt1-r-006",
       "cat": "realtalk",
-      "text": "What's a rule you think is fair? What's one you think is unfair?"
+      "text": "What's a family rule you'd change — and what would you replace it with?"
     },
     {
       "id": "dt1-r-007",
@@ -375,7 +375,7 @@
     {
       "id": "dt1-r-009",
       "cat": "realtalk",
-      "text": "Who's a friend you've drifted from? Do you miss them?"
+      "text": "Who's someone you'd like to be better friends with?"
     },
     {
       "id": "dt1-r-010",
@@ -405,7 +405,7 @@
     {
       "id": "dt1-r-015",
       "cat": "realtalk",
-      "text": "What's the worst thing about getting older? The best thing?"
+      "text": "What do you think gets better as you get older?"
     },
     {
       "id": "dt1-r-016",
@@ -435,8 +435,7 @@
     {
       "id": "dt1-r-021",
       "cat": "realtalk",
-      "text": "What scares you about growing up?",
-      "depth": 3
+      "text": "What part of being an adult do you think you'd already be good at?"
     },
     {
       "id": "dt1-r-022",
@@ -451,8 +450,7 @@
     {
       "id": "dt1-r-024",
       "cat": "realtalk",
-      "text": "When do you feel least like yourself?",
-      "depth": 3
+      "text": "What always helps you reset after a rough day?"
     },
     {
       "id": "dt1-r-025",
@@ -467,14 +465,13 @@
     {
       "id": "dt1-r-027",
       "cat": "realtalk",
-      "text": "What's a hard thing you've been thinking about?",
+      "text": "What's something big you've been thinking about lately?",
       "depth": 3
     },
     {
       "id": "dt1-r-028",
       "cat": "realtalk",
-      "text": "What's something you wish you were braver about?",
-      "depth": 3
+      "text": "What's something you want to try that takes guts?"
     },
     {
       "id": "dt1-r-029",
@@ -489,7 +486,7 @@
     {
       "id": "dt1-r-031",
       "cat": "realtalk",
-      "text": "What's something about our family you'd change?"
+      "text": "If you could add one thing to how our family does life, what would it be?"
     },
     {
       "id": "dt1-r-032",
@@ -504,7 +501,7 @@
     {
       "id": "dt1-r-034",
       "cat": "realtalk",
-      "text": "What's something we used to do together that you miss?"
+      "text": "What's something we used to do together that we should bring back?"
     },
     {
       "id": "dt1-r-035",
@@ -584,7 +581,7 @@
     {
       "id": "dt1-r-050",
       "cat": "realtalk",
-      "text": "What's something you wish people did less of?"
+      "text": "Who made your week better recently? What did they do?"
     },
     {
       "id": "dt1-r-051",
@@ -594,8 +591,7 @@
     {
       "id": "dt1-r-052",
       "cat": "realtalk",
-      "text": "If you could redo one moment in your life, would you? Which one?",
-      "depth": 3
+      "text": "If you could live one day of your life again — just to enjoy it — which day?"
     },
     {
       "id": "dt1-r-053",
@@ -632,7 +628,7 @@
     {
       "id": "dt1-r-059",
       "cat": "realtalk",
-      "text": "What's something I've gotten wrong about you?",
+      "text": "What's something about you that you'd like me to understand better?",
       "depth": 3
     },
     {
@@ -648,7 +644,7 @@
     {
       "id": "dt1-r-062",
       "cat": "realtalk",
-      "text": "What's something you secretly worry about?",
+      "text": "What's something on your mind that we've never talked about?",
       "depth": 3
     },
     {
@@ -659,7 +655,7 @@
     {
       "id": "dt1-r-064",
       "cat": "realtalk",
-      "text": "What's something you actually like about yourself?"
+      "text": "What's something you really like about yourself?"
     },
     {
       "id": "dt1-r-065",
