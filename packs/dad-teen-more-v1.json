@@ -405,7 +405,7 @@
     {
       "id": "dtm1-r-026",
       "cat": "realtalk",
-      "text": "What's something I do that actually helps — that you'd want me to keep doing?"
+      "text": "What's something I do that really helps — that you'd want me to keep doing?"
     },
     {
       "id": "dtm1-r-027",
@@ -502,6 +502,22 @@
       "id": "dtm1-r-045",
       "cat": "realtalk",
       "text": "What's the best advice you'd give someone two years younger than you?"
+    },
+    {
+      "id": "dtm1-r-046",
+      "cat": "realtalk",
+      "text": "What's one thing you wish I did differently as your dad?",
+      "depth": 3
+    },
+    {
+      "id": "dtm1-r-047",
+      "cat": "realtalk",
+      "text": "What's the best thing I could do for you this week?"
+    },
+    {
+      "id": "dtm1-r-048",
+      "cat": "realtalk",
+      "text": "When do you feel most like we are on the same team?"
     }
   ]
 }
