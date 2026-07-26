@@ -100,7 +100,7 @@
     {
       "id": "dtm1-c-020",
       "cat": "conversation",
-      "text": "Best pizza topping combination — final answer?"
+      "text": "Best pizza topping combo — final answer?"
     },
     {
       "id": "dtm1-c-021",
@@ -165,7 +165,7 @@
     {
       "id": "dtm1-c-033",
       "cat": "conversation",
-      "text": "If you could bring back any discontinued snack or menu item, what?"
+      "text": "What's a snack they stopped making that you'd bring back?"
     },
     {
       "id": "dtm1-c-034",
@@ -220,7 +220,7 @@
     {
       "id": "dtm1-c-044",
       "cat": "conversation",
-      "text": "What fictional place would you live in if you could?"
+      "text": "What made-up place from a movie, show, or game would you live in?"
     },
     {
       "id": "dtm1-c-045",
@@ -365,7 +365,7 @@
     {
       "id": "dtm1-r-018",
       "cat": "realtalk",
-      "text": "What's something about your generation you're actually proud of?"
+      "text": "What's something about people your age you're actually proud of?"
     },
     {
       "id": "dtm1-r-019",

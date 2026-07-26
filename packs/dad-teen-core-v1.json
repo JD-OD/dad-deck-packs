@@ -190,7 +190,7 @@
     {
       "id": "dt1-c-038",
       "cat": "conversation",
-      "text": "If your life was a movie, what genre?"
+      "text": "If your life was a movie, what kind of movie would it be?"
     },
     {
       "id": "dt1-c-039",
@@ -210,7 +210,7 @@
     {
       "id": "dt1-c-042",
       "cat": "conversation",
-      "text": "If you had to give a TED talk on anything you know, what?"
+      "text": "If you had to give a talk on anything you know, what would you pick?"
     },
     {
       "id": "dt1-c-043",
@@ -220,7 +220,7 @@
     {
       "id": "dt1-c-044",
       "cat": "conversation",
-      "text": "What animal would represent you?"
+      "text": "What animal is most like you?"
     },
     {
       "id": "dt1-c-045",
@@ -380,7 +380,7 @@
     {
       "id": "dt1-r-010",
       "cat": "realtalk",
-      "text": "What's a quality you look for in a friend?"
+      "text": "What do you look for in a friend?"
     },
     {
       "id": "dt1-r-011",
@@ -555,7 +555,7 @@
     {
       "id": "dt1-r-044",
       "cat": "realtalk",
-      "text": "What's something you find genuinely beautiful?"
+      "text": "What's something you think is really beautiful?"
     },
     {
       "id": "dt1-r-045",
