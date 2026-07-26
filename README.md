@@ -20,6 +20,22 @@ Questions exist to create **connection, not correction**. They should:
 - Never teach, fix, judge, quiz, or steer toward a lesson
 - Be askable in a car, at a table, in line — light settings, low stakes
 
+### Hard exclusions (never qualified for any pack)
+
+Questions that interrogate a teen about romance/dating, substances (smoking,
+vaping, alcohol, drugs), sex, or anything that reads as surveillance or an
+agenda. One question like that can burn the kid's trust in the whole deck.
+If a topic matters that much, it deserves a real conversation the parent
+initiates — not a card.
+
+### Depth
+
+Each question may carry `"depth": 1 | 2 | 3` — how much relational warmth it
+needs before surfacing (1 light, 2 deeper, 3 heavy). Defaults when omitted:
+`conversation` = 1, `realtalk` = 2. The app holds depth-3 questions back until
+several questions have actually been asked in that tab, then blends them in.
+Tag sparingly; most questions should stay at their default.
+
 ## Rules
 
 - **Packs are append-only.** Never edit or remove a shipped question — devices

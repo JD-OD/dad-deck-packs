@@ -2,105 +2,506 @@
   "id": "dad-teen-more-v1",
   "deck": "dad-teen",
   "questions": [
-    { "id": "dtm1-c-001", "cat": "conversation", "text": "What's the best thing you've eaten this month?" },
-    { "id": "dtm1-c-002", "cat": "conversation", "text": "If you could design one level of a video game, what would be in it?" },
-    { "id": "dtm1-c-003", "cat": "conversation", "text": "What's a sound you love and a sound you can't stand?" },
-    { "id": "dtm1-c-004", "cat": "conversation", "text": "Who at school always makes things more fun?" },
-    { "id": "dtm1-c-005", "cat": "conversation", "text": "If you got to rename our family group chat, what would you call it?" },
-    { "id": "dtm1-c-006", "cat": "conversation", "text": "What's the most useless talent you have?" },
-    { "id": "dtm1-c-007", "cat": "conversation", "text": "If you could instantly master any instrument, which one?" },
-    { "id": "dtm1-c-008", "cat": "conversation", "text": "What's a movie everyone loves that you think is overrated?" },
-    { "id": "dtm1-c-009", "cat": "conversation", "text": "What's the best gift you've ever gotten? What made it great?" },
-    { "id": "dtm1-c-010", "cat": "conversation", "text": "If you could swap lives with anyone for a day, who?" },
-    { "id": "dtm1-c-011", "cat": "conversation", "text": "What's your favorite time of day? What's good about it?" },
-    { "id": "dtm1-c-012", "cat": "conversation", "text": "If we took a road trip anywhere within a day's drive, where should we go?" },
-    { "id": "dtm1-c-013", "cat": "conversation", "text": "What's a food combo you swear by that sounds weird?" },
-    { "id": "dtm1-c-014", "cat": "conversation", "text": "What's the best thing about your best friend?" },
-    { "id": "dtm1-c-015", "cat": "conversation", "text": "If you could put one thing in a time capsule to open at 30, what would it be?" },
-    { "id": "dtm1-c-016", "cat": "conversation", "text": "What's something you saw online this week that you actually thought about later?" },
-    { "id": "dtm1-c-017", "cat": "conversation", "text": "If you could ask any famous person one question, who and what?" },
-    { "id": "dtm1-c-018", "cat": "conversation", "text": "What's your walk-up song — the one that plays every time you enter a room?" },
-    { "id": "dtm1-c-019", "cat": "conversation", "text": "What would you name a boat if you had one?" },
-    { "id": "dtm1-c-020", "cat": "conversation", "text": "Best pizza topping combination — final answer?" },
-    { "id": "dtm1-c-021", "cat": "conversation", "text": "If school had a class called Life Stuff, what should it actually teach?" },
-    { "id": "dtm1-c-022", "cat": "conversation", "text": "What's something you're weirdly picky about?" },
-    { "id": "dtm1-c-023", "cat": "conversation", "text": "If you could teleport one place for just one hour today, where?" },
-    { "id": "dtm1-c-024", "cat": "conversation", "text": "What's an ad or commercial that actually made you laugh?" },
-    { "id": "dtm1-c-025", "cat": "conversation", "text": "What's your favorite thing in the house right now?" },
-    { "id": "dtm1-c-026", "cat": "conversation", "text": "If animals could talk, which one would be the funniest?" },
-    { "id": "dtm1-c-027", "cat": "conversation", "text": "What's the best thing that happened this week — even something tiny?" },
-    { "id": "dtm1-c-028", "cat": "conversation", "text": "If you had a podcast, what would it be about?" },
-    { "id": "dtm1-c-029", "cat": "conversation", "text": "What's a piece of clothing you'd wear every day if you could?" },
-    { "id": "dtm1-c-030", "cat": "conversation", "text": "Ocean or mountains — where would you rather live, and why?" },
-    { "id": "dtm1-c-031", "cat": "conversation", "text": "What's something adults do that you're never going to do?" },
-    { "id": "dtm1-c-032", "cat": "conversation", "text": "What emoji do you use the most, and what does it mean coming from you?" },
-    { "id": "dtm1-c-033", "cat": "conversation", "text": "If you could bring back any discontinued snack or menu item, what?" },
-    { "id": "dtm1-c-034", "cat": "conversation", "text": "What's the hardest you've ever laughed?" },
-    { "id": "dtm1-c-035", "cat": "conversation", "text": "If your friends had to describe you in three words, what would they say?" },
-    { "id": "dtm1-c-036", "cat": "conversation", "text": "What's a skill you think everyone should learn?" },
-    { "id": "dtm1-c-037", "cat": "conversation", "text": "If you could watch one movie again for the first time, which one?" },
-    { "id": "dtm1-c-038", "cat": "conversation", "text": "What's your ideal weather?" },
-    { "id": "dtm1-c-039", "cat": "conversation", "text": "What's something small you're looking forward to?" },
-    { "id": "dtm1-c-040", "cat": "conversation", "text": "If everyone in the world had to follow one rule you made for a day, what's the rule?" },
-    { "id": "dtm1-c-041", "cat": "conversation", "text": "What's the best thing you've ever built, made, or created?" },
-    { "id": "dtm1-c-042", "cat": "conversation", "text": "Who's the most interesting person you follow online? What makes them interesting?" },
-    { "id": "dtm1-c-043", "cat": "conversation", "text": "You get $50 that has to be spent on fun today. What's the plan?" },
-    { "id": "dtm1-c-044", "cat": "conversation", "text": "What fictional place would you live in if you could?" },
-    { "id": "dtm1-c-045", "cat": "conversation", "text": "What's your go-to order at your favorite fast food spot?" },
-    { "id": "dtm1-c-046", "cat": "conversation", "text": "If you could see one concert — any artist, past or present — who?" },
-    { "id": "dtm1-c-047", "cat": "conversation", "text": "What's a question you wish people would stop asking you?" },
-    { "id": "dtm1-c-048", "cat": "conversation", "text": "What's the weirdest fact you know?" },
-    { "id": "dtm1-c-049", "cat": "conversation", "text": "If our pets could leave us online reviews, what would they say?" },
-    { "id": "dtm1-c-050", "cat": "conversation", "text": "What's a tiny thing that instantly improves your day?" },
-    { "id": "dtm1-c-051", "cat": "conversation", "text": "What's the best meal our family makes at home?" },
-    { "id": "dtm1-c-052", "cat": "conversation", "text": "If you could add one feature to your phone that doesn't exist, what would it do?" },
-    { "id": "dtm1-c-053", "cat": "conversation", "text": "What's a video you could rewatch forever and still laugh?" },
-    { "id": "dtm1-c-054", "cat": "conversation", "text": "If you designed a theme park ride, what would it be like?" },
-    { "id": "dtm1-c-055", "cat": "conversation", "text": "What's something you're curious to try that you've never told anyone about?" },
-    { "id": "dtm1-r-001", "cat": "realtalk", "text": "When was the last time you felt totally in the zone — like time disappeared?" },
-    { "id": "dtm1-r-002", "cat": "realtalk", "text": "What's something you did this year that younger-you would think is awesome?" },
-    { "id": "dtm1-r-003", "cat": "realtalk", "text": "Who really gets you? What do they do that makes it feel that way?" },
-    { "id": "dtm1-r-004", "cat": "realtalk", "text": "What's the best team or group you've ever been part of? What made it work?" },
-    { "id": "dtm1-r-005", "cat": "realtalk", "text": "When do you feel strongest?" },
-    { "id": "dtm1-r-006", "cat": "realtalk", "text": "What's a compliment you've gotten that you still think about?" },
-    { "id": "dtm1-r-007", "cat": "realtalk", "text": "What's something people can always count on you for?" },
-    { "id": "dtm1-r-008", "cat": "realtalk", "text": "If you could protect one thing about your life right now so it never changed, what would it be?" },
-    { "id": "dtm1-r-009", "cat": "realtalk", "text": "What's a moment when you surprised yourself?" },
-    { "id": "dtm1-r-010", "cat": "realtalk", "text": "What do you hope people say about you when you're not in the room?" },
-    { "id": "dtm1-r-011", "cat": "realtalk", "text": "What's something hard you're doing right now that nobody gives you credit for?" },
-    { "id": "dtm1-r-012", "cat": "realtalk", "text": "When was the last time you helped someone in a way that actually mattered?" },
-    { "id": "dtm1-r-013", "cat": "realtalk", "text": "What's a decision you made that you're proud of, even if nobody noticed?" },
-    { "id": "dtm1-r-014", "cat": "realtalk", "text": "What's something you believe that you'd stand by even if your friends disagreed?" },
-    { "id": "dtm1-r-015", "cat": "realtalk", "text": "Which friendship in your life feels the most solid? What makes it solid?" },
-    { "id": "dtm1-r-016", "cat": "realtalk", "text": "What's a small win from this week that nobody knows about?" },
-    { "id": "dtm1-r-017", "cat": "realtalk", "text": "If you could get better at one thing by this time next year, what would you pick?" },
-    { "id": "dtm1-r-018", "cat": "realtalk", "text": "What's something about your generation you're actually proud of?" },
-    { "id": "dtm1-r-019", "cat": "realtalk", "text": "What's a way you've changed in the last year that you like?" },
-    { "id": "dtm1-r-020", "cat": "realtalk", "text": "Who believes in you? How can you tell?" },
-    { "id": "dtm1-r-021", "cat": "realtalk", "text": "When have you felt most alive this year?" },
-    { "id": "dtm1-r-022", "cat": "realtalk", "text": "What's something you'd want to teach your own kids someday?" },
-    { "id": "dtm1-r-023", "cat": "realtalk", "text": "What's a moment when our family was at its best?" },
-    { "id": "dtm1-r-024", "cat": "realtalk", "text": "What do you wish we did more of together?" },
-    { "id": "dtm1-r-025", "cat": "realtalk", "text": "If you had a completely free Saturday with anyone you chose, what would it look like?" },
-    { "id": "dtm1-r-026", "cat": "realtalk", "text": "What's something I do that actually helps — that you'd want me to keep doing?" },
-    { "id": "dtm1-r-027", "cat": "realtalk", "text": "What's a time you felt really listened to?" },
-    { "id": "dtm1-r-028", "cat": "realtalk", "text": "What does a good day feel like at the end of it?" },
-    { "id": "dtm1-r-029", "cat": "realtalk", "text": "What's something you're slowly getting better at, even if it's not obvious yet?" },
-    { "id": "dtm1-r-030", "cat": "realtalk", "text": "What's a risk you took that was worth it?" },
-    { "id": "dtm1-r-031", "cat": "realtalk", "text": "What do you want more of in your life right now?" },
-    { "id": "dtm1-r-032", "cat": "realtalk", "text": "What's a family memory you'd want to keep going forever?" },
-    { "id": "dtm1-r-033", "cat": "realtalk", "text": "When you imagine being 20, what do you hope a normal Tuesday looks like?" },
-    { "id": "dtm1-r-034", "cat": "realtalk", "text": "What's something you used to be scared of that you're not anymore?" },
-    { "id": "dtm1-r-035", "cat": "realtalk", "text": "What's the nicest thing you've done for someone that they never found out about?" },
-    { "id": "dtm1-r-036", "cat": "realtalk", "text": "What music do you put on when you actually need it — not just as background?" },
-    { "id": "dtm1-r-037", "cat": "realtalk", "text": "What's a question about my life you've wondered about but never asked?" },
-    { "id": "dtm1-r-038", "cat": "realtalk", "text": "What was the best part of being a little kid?" },
-    { "id": "dtm1-r-039", "cat": "realtalk", "text": "What's something you want to be known for by the end of this school year?" },
-    { "id": "dtm1-r-040", "cat": "realtalk", "text": "If you wrote a letter to yourself to open in five years, what's one line you'd put in it?" },
-    { "id": "dtm1-r-041", "cat": "realtalk", "text": "Where do you feel completely comfortable being yourself?" },
-    { "id": "dtm1-r-042", "cat": "realtalk", "text": "What's one thing you'd want me to understand about your world that I probably don't?" },
-    { "id": "dtm1-r-043", "cat": "realtalk", "text": "When have you seen real courage up close?" },
-    { "id": "dtm1-r-044", "cat": "realtalk", "text": "What's good in your life right now that you'd want to make sure stays good?" },
-    { "id": "dtm1-r-045", "cat": "realtalk", "text": "What's the best advice you'd give someone two years younger than you?" }
+    {
+      "id": "dtm1-c-001",
+      "cat": "conversation",
+      "text": "What's the best thing you've eaten this month?"
+    },
+    {
+      "id": "dtm1-c-002",
+      "cat": "conversation",
+      "text": "If you could design one level of a video game, what would be in it?"
+    },
+    {
+      "id": "dtm1-c-003",
+      "cat": "conversation",
+      "text": "What's a sound you love and a sound you can't stand?"
+    },
+    {
+      "id": "dtm1-c-004",
+      "cat": "conversation",
+      "text": "Who at school always makes things more fun?"
+    },
+    {
+      "id": "dtm1-c-005",
+      "cat": "conversation",
+      "text": "If you got to rename our family group chat, what would you call it?"
+    },
+    {
+      "id": "dtm1-c-006",
+      "cat": "conversation",
+      "text": "What's the most useless talent you have?"
+    },
+    {
+      "id": "dtm1-c-007",
+      "cat": "conversation",
+      "text": "If you could instantly master any instrument, which one?"
+    },
+    {
+      "id": "dtm1-c-008",
+      "cat": "conversation",
+      "text": "What's a movie everyone loves that you think is overrated?"
+    },
+    {
+      "id": "dtm1-c-009",
+      "cat": "conversation",
+      "text": "What's the best gift you've ever gotten? What made it great?"
+    },
+    {
+      "id": "dtm1-c-010",
+      "cat": "conversation",
+      "text": "If you could swap lives with anyone for a day, who?"
+    },
+    {
+      "id": "dtm1-c-011",
+      "cat": "conversation",
+      "text": "What's your favorite time of day? What's good about it?"
+    },
+    {
+      "id": "dtm1-c-012",
+      "cat": "conversation",
+      "text": "If we took a road trip anywhere within a day's drive, where should we go?"
+    },
+    {
+      "id": "dtm1-c-013",
+      "cat": "conversation",
+      "text": "What's a food combo you swear by that sounds weird?"
+    },
+    {
+      "id": "dtm1-c-014",
+      "cat": "conversation",
+      "text": "What's the best thing about your best friend?"
+    },
+    {
+      "id": "dtm1-c-015",
+      "cat": "conversation",
+      "text": "If you could put one thing in a time capsule to open at 30, what would it be?"
+    },
+    {
+      "id": "dtm1-c-016",
+      "cat": "conversation",
+      "text": "What's something you saw online this week that you actually thought about later?"
+    },
+    {
+      "id": "dtm1-c-017",
+      "cat": "conversation",
+      "text": "If you could ask any famous person one question, who and what?"
+    },
+    {
+      "id": "dtm1-c-018",
+      "cat": "conversation",
+      "text": "What's your walk-up song — the one that plays every time you enter a room?"
+    },
+    {
+      "id": "dtm1-c-019",
+      "cat": "conversation",
+      "text": "What would you name a boat if you had one?"
+    },
+    {
+      "id": "dtm1-c-020",
+      "cat": "conversation",
+      "text": "Best pizza topping combination — final answer?"
+    },
+    {
+      "id": "dtm1-c-021",
+      "cat": "conversation",
+      "text": "If school had a class called Life Stuff, what should it actually teach?"
+    },
+    {
+      "id": "dtm1-c-022",
+      "cat": "conversation",
+      "text": "What's something you're weirdly picky about?"
+    },
+    {
+      "id": "dtm1-c-023",
+      "cat": "conversation",
+      "text": "If you could teleport one place for just one hour today, where?"
+    },
+    {
+      "id": "dtm1-c-024",
+      "cat": "conversation",
+      "text": "What's an ad or commercial that actually made you laugh?"
+    },
+    {
+      "id": "dtm1-c-025",
+      "cat": "conversation",
+      "text": "What's your favorite thing in the house right now?"
+    },
+    {
+      "id": "dtm1-c-026",
+      "cat": "conversation",
+      "text": "If animals could talk, which one would be the funniest?"
+    },
+    {
+      "id": "dtm1-c-027",
+      "cat": "conversation",
+      "text": "What's the best thing that happened this week — even something tiny?"
+    },
+    {
+      "id": "dtm1-c-028",
+      "cat": "conversation",
+      "text": "If you had a podcast, what would it be about?"
+    },
+    {
+      "id": "dtm1-c-029",
+      "cat": "conversation",
+      "text": "What's a piece of clothing you'd wear every day if you could?"
+    },
+    {
+      "id": "dtm1-c-030",
+      "cat": "conversation",
+      "text": "Ocean or mountains — where would you rather live, and why?"
+    },
+    {
+      "id": "dtm1-c-031",
+      "cat": "conversation",
+      "text": "What's something adults do that you're never going to do?"
+    },
+    {
+      "id": "dtm1-c-032",
+      "cat": "conversation",
+      "text": "What emoji do you use the most, and what does it mean coming from you?"
+    },
+    {
+      "id": "dtm1-c-033",
+      "cat": "conversation",
+      "text": "If you could bring back any discontinued snack or menu item, what?"
+    },
+    {
+      "id": "dtm1-c-034",
+      "cat": "conversation",
+      "text": "What's the hardest you've ever laughed?"
+    },
+    {
+      "id": "dtm1-c-035",
+      "cat": "conversation",
+      "text": "If your friends had to describe you in three words, what would they say?"
+    },
+    {
+      "id": "dtm1-c-036",
+      "cat": "conversation",
+      "text": "What's a skill you think everyone should learn?"
+    },
+    {
+      "id": "dtm1-c-037",
+      "cat": "conversation",
+      "text": "If you could watch one movie again for the first time, which one?"
+    },
+    {
+      "id": "dtm1-c-038",
+      "cat": "conversation",
+      "text": "What's your ideal weather?"
+    },
+    {
+      "id": "dtm1-c-039",
+      "cat": "conversation",
+      "text": "What's something small you're looking forward to?"
+    },
+    {
+      "id": "dtm1-c-040",
+      "cat": "conversation",
+      "text": "If everyone in the world had to follow one rule you made for a day, what's the rule?"
+    },
+    {
+      "id": "dtm1-c-041",
+      "cat": "conversation",
+      "text": "What's the best thing you've ever built, made, or created?"
+    },
+    {
+      "id": "dtm1-c-042",
+      "cat": "conversation",
+      "text": "Who's the most interesting person you follow online? What makes them interesting?"
+    },
+    {
+      "id": "dtm1-c-043",
+      "cat": "conversation",
+      "text": "You get $50 that has to be spent on fun today. What's the plan?"
+    },
+    {
+      "id": "dtm1-c-044",
+      "cat": "conversation",
+      "text": "What fictional place would you live in if you could?"
+    },
+    {
+      "id": "dtm1-c-045",
+      "cat": "conversation",
+      "text": "What's your go-to order at your favorite fast food spot?"
+    },
+    {
+      "id": "dtm1-c-046",
+      "cat": "conversation",
+      "text": "If you could see one concert — any artist, past or present — who?"
+    },
+    {
+      "id": "dtm1-c-047",
+      "cat": "conversation",
+      "text": "What's a question you wish people would stop asking you?"
+    },
+    {
+      "id": "dtm1-c-048",
+      "cat": "conversation",
+      "text": "What's the weirdest fact you know?"
+    },
+    {
+      "id": "dtm1-c-049",
+      "cat": "conversation",
+      "text": "If our pets could leave us online reviews, what would they say?"
+    },
+    {
+      "id": "dtm1-c-050",
+      "cat": "conversation",
+      "text": "What's a tiny thing that instantly improves your day?"
+    },
+    {
+      "id": "dtm1-c-051",
+      "cat": "conversation",
+      "text": "What's the best meal our family makes at home?"
+    },
+    {
+      "id": "dtm1-c-052",
+      "cat": "conversation",
+      "text": "If you could add one feature to your phone that doesn't exist, what would it do?"
+    },
+    {
+      "id": "dtm1-c-053",
+      "cat": "conversation",
+      "text": "What's a video you could rewatch forever and still laugh?"
+    },
+    {
+      "id": "dtm1-c-054",
+      "cat": "conversation",
+      "text": "If you designed a theme park ride, what would it be like?"
+    },
+    {
+      "id": "dtm1-c-055",
+      "cat": "conversation",
+      "text": "What's something you're curious to try that you've never told anyone about?"
+    },
+    {
+      "id": "dtm1-r-001",
+      "cat": "realtalk",
+      "text": "When was the last time you felt totally in the zone — like time disappeared?"
+    },
+    {
+      "id": "dtm1-r-002",
+      "cat": "realtalk",
+      "text": "What's something you did this year that younger-you would think is awesome?"
+    },
+    {
+      "id": "dtm1-r-003",
+      "cat": "realtalk",
+      "text": "Who really gets you? What do they do that makes it feel that way?"
+    },
+    {
+      "id": "dtm1-r-004",
+      "cat": "realtalk",
+      "text": "What's the best team or group you've ever been part of? What made it work?"
+    },
+    {
+      "id": "dtm1-r-005",
+      "cat": "realtalk",
+      "text": "When do you feel strongest?"
+    },
+    {
+      "id": "dtm1-r-006",
+      "cat": "realtalk",
+      "text": "What's a compliment you've gotten that you still think about?"
+    },
+    {
+      "id": "dtm1-r-007",
+      "cat": "realtalk",
+      "text": "What's something people can always count on you for?"
+    },
+    {
+      "id": "dtm1-r-008",
+      "cat": "realtalk",
+      "text": "If you could protect one thing about your life right now so it never changed, what would it be?"
+    },
+    {
+      "id": "dtm1-r-009",
+      "cat": "realtalk",
+      "text": "What's a moment when you surprised yourself?"
+    },
+    {
+      "id": "dtm1-r-010",
+      "cat": "realtalk",
+      "text": "What do you hope people say about you when you're not in the room?"
+    },
+    {
+      "id": "dtm1-r-011",
+      "cat": "realtalk",
+      "text": "What's something hard you're doing right now that nobody gives you credit for?"
+    },
+    {
+      "id": "dtm1-r-012",
+      "cat": "realtalk",
+      "text": "When was the last time you helped someone in a way that actually mattered?"
+    },
+    {
+      "id": "dtm1-r-013",
+      "cat": "realtalk",
+      "text": "What's a decision you made that you're proud of, even if nobody noticed?"
+    },
+    {
+      "id": "dtm1-r-014",
+      "cat": "realtalk",
+      "text": "What's something you believe that you'd stand by even if your friends disagreed?"
+    },
+    {
+      "id": "dtm1-r-015",
+      "cat": "realtalk",
+      "text": "Which friendship in your life feels the most solid? What makes it solid?"
+    },
+    {
+      "id": "dtm1-r-016",
+      "cat": "realtalk",
+      "text": "What's a small win from this week that nobody knows about?"
+    },
+    {
+      "id": "dtm1-r-017",
+      "cat": "realtalk",
+      "text": "If you could get better at one thing by this time next year, what would you pick?"
+    },
+    {
+      "id": "dtm1-r-018",
+      "cat": "realtalk",
+      "text": "What's something about your generation you're actually proud of?"
+    },
+    {
+      "id": "dtm1-r-019",
+      "cat": "realtalk",
+      "text": "What's a way you've changed in the last year that you like?"
+    },
+    {
+      "id": "dtm1-r-020",
+      "cat": "realtalk",
+      "text": "Who believes in you? How can you tell?"
+    },
+    {
+      "id": "dtm1-r-021",
+      "cat": "realtalk",
+      "text": "When have you felt most alive this year?"
+    },
+    {
+      "id": "dtm1-r-022",
+      "cat": "realtalk",
+      "text": "What's something you'd want to teach your own kids someday?"
+    },
+    {
+      "id": "dtm1-r-023",
+      "cat": "realtalk",
+      "text": "What's a moment when our family was at its best?"
+    },
+    {
+      "id": "dtm1-r-024",
+      "cat": "realtalk",
+      "text": "What do you wish we did more of together?"
+    },
+    {
+      "id": "dtm1-r-025",
+      "cat": "realtalk",
+      "text": "If you had a completely free Saturday with anyone you chose, what would it look like?"
+    },
+    {
+      "id": "dtm1-r-026",
+      "cat": "realtalk",
+      "text": "What's something I do that actually helps — that you'd want me to keep doing?"
+    },
+    {
+      "id": "dtm1-r-027",
+      "cat": "realtalk",
+      "text": "What's a time you felt really listened to?"
+    },
+    {
+      "id": "dtm1-r-028",
+      "cat": "realtalk",
+      "text": "What does a good day feel like at the end of it?"
+    },
+    {
+      "id": "dtm1-r-029",
+      "cat": "realtalk",
+      "text": "What's something you're slowly getting better at, even if it's not obvious yet?"
+    },
+    {
+      "id": "dtm1-r-030",
+      "cat": "realtalk",
+      "text": "What's a risk you took that was worth it?"
+    },
+    {
+      "id": "dtm1-r-031",
+      "cat": "realtalk",
+      "text": "What do you want more of in your life right now?"
+    },
+    {
+      "id": "dtm1-r-032",
+      "cat": "realtalk",
+      "text": "What's a family memory you'd want to keep going forever?"
+    },
+    {
+      "id": "dtm1-r-033",
+      "cat": "realtalk",
+      "text": "When you imagine being 20, what do you hope a normal Tuesday looks like?"
+    },
+    {
+      "id": "dtm1-r-034",
+      "cat": "realtalk",
+      "text": "What's something you used to be scared of that you're not anymore?"
+    },
+    {
+      "id": "dtm1-r-035",
+      "cat": "realtalk",
+      "text": "What's the nicest thing you've done for someone that they never found out about?"
+    },
+    {
+      "id": "dtm1-r-036",
+      "cat": "realtalk",
+      "text": "What music do you put on when you actually need it — not just as background?"
+    },
+    {
+      "id": "dtm1-r-037",
+      "cat": "realtalk",
+      "text": "What's a question about my life you've wondered about but never asked?"
+    },
+    {
+      "id": "dtm1-r-038",
+      "cat": "realtalk",
+      "text": "What was the best part of being a little kid?"
+    },
+    {
+      "id": "dtm1-r-039",
+      "cat": "realtalk",
+      "text": "What's something you want to be known for by the end of this school year?"
+    },
+    {
+      "id": "dtm1-r-040",
+      "cat": "realtalk",
+      "text": "If you wrote a letter to yourself to open in five years, what's one line you'd put in it?"
+    },
+    {
+      "id": "dtm1-r-041",
+      "cat": "realtalk",
+      "text": "Where do you feel completely comfortable being yourself?"
+    },
+    {
+      "id": "dtm1-r-042",
+      "cat": "realtalk",
+      "text": "What's one thing you'd want me to understand about your world that I probably don't?",
+      "depth": 3
+    },
+    {
+      "id": "dtm1-r-043",
+      "cat": "realtalk",
+      "text": "When have you seen real courage up close?"
+    },
+    {
+      "id": "dtm1-r-044",
+      "cat": "realtalk",
+      "text": "What's good in your life right now that you'd want to make sure stays good?"
+    },
+    {
+      "id": "dtm1-r-045",
+      "cat": "realtalk",
+      "text": "What's the best advice you'd give someone two years younger than you?"
+    }
   ]
 }

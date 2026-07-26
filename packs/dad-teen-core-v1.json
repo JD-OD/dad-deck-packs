@@ -395,7 +395,8 @@
     {
       "id": "dt1-r-013",
       "cat": "realtalk",
-      "text": "Have you ever had a friend let you down? What happened?"
+      "text": "Have you ever had a friend let you down? What happened?",
+      "depth": 3
     },
     {
       "id": "dt1-r-014",
@@ -435,7 +436,8 @@
     {
       "id": "dt1-r-021",
       "cat": "realtalk",
-      "text": "What scares you about growing up?"
+      "text": "What scares you about growing up?",
+      "depth": 3
     },
     {
       "id": "dt1-r-022",
@@ -450,7 +452,8 @@
     {
       "id": "dt1-r-024",
       "cat": "realtalk",
-      "text": "When do you feel least like yourself?"
+      "text": "When do you feel least like yourself?",
+      "depth": 3
     },
     {
       "id": "dt1-r-025",
@@ -465,12 +468,14 @@
     {
       "id": "dt1-r-027",
       "cat": "realtalk",
-      "text": "What's a hard thing you've been thinking about?"
+      "text": "What's a hard thing you've been thinking about?",
+      "depth": 3
     },
     {
       "id": "dt1-r-028",
       "cat": "realtalk",
-      "text": "What's something you wish you were braver about?"
+      "text": "What's something you wish you were braver about?",
+      "depth": 3
     },
     {
       "id": "dt1-r-029",
@@ -590,12 +595,14 @@
     {
       "id": "dt1-r-052",
       "cat": "realtalk",
-      "text": "If you could redo one moment in your life, would you? Which one?"
+      "text": "If you could redo one moment in your life, would you? Which one?",
+      "depth": 3
     },
     {
       "id": "dt1-r-053",
       "cat": "realtalk",
-      "text": "What's a story you've never told me?"
+      "text": "What's a story you've never told me?",
+      "depth": 3
     },
     {
       "id": "dt1-r-054",
@@ -605,7 +612,8 @@
     {
       "id": "dt1-r-055",
       "cat": "realtalk",
-      "text": "What's something you wish I knew about you?"
+      "text": "What's something you wish I knew about you?",
+      "depth": 3
     },
     {
       "id": "dt1-r-056",
@@ -625,7 +633,8 @@
     {
       "id": "dt1-r-059",
       "cat": "realtalk",
-      "text": "What's something I've gotten wrong about you?"
+      "text": "What's something I've gotten wrong about you?",
+      "depth": 3
     },
     {
       "id": "dt1-r-060",
@@ -640,7 +649,8 @@
     {
       "id": "dt1-r-062",
       "cat": "realtalk",
-      "text": "What's something you secretly worry about?"
+      "text": "What's something you secretly worry about?",
+      "depth": 3
     },
     {
       "id": "dt1-r-063",
