@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "decks": {
+    "dad-teen": {
+      "title": "The Dad Deck",
+      "packs": [
+        { "id": "dad-teen-core-v1", "url": "packs/dad-teen-core-v1.json", "count": 131 },
+        { "id": "dad-teen-more-v1", "url": "packs/dad-teen-more-v1.json", "count": 100 }
+      ]
+    },
+    "dad-tween": {
+      "title": "The Dad Deck — Ages 8-12",
+      "packs": [
+        { "id": "dad-tween-core-v1", "url": "packs/dad-tween-core-v1.json", "count": 50 }
+      ]
+    },
+    "couple": {
+      "title": "The Couple Deck",
+      "packs": [
+        { "id": "couple-core-v1", "url": "packs/couple-core-v1.json", "count": 50 }
+      ]
+    }
+  }
+}
