@@ -36,6 +36,12 @@ needs before surfacing (1 light, 2 deeper, 3 heavy). Defaults when omitted:
 several questions have actually been asked in that tab, then blends them in.
 Tag sparingly; most questions should stay at their default.
 
+### Pronoun tokens
+
+Question text may carry pronoun tokens — `{kid} {he} {He} {him} {his} {man}` —
+which the app resolves to son/daughter wording chosen by the parent. Use them
+wherever a question would otherwise assume a boy or a girl.
+
 ## Rules
 
 - **Packs are append-only.** Never edit or remove a shipped question — devices

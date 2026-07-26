@@ -496,7 +496,7 @@
     {
       "id": "dt1-r-033",
       "cat": "realtalk",
-      "text": "What do you remember about being little with your brother?"
+      "text": "What do you remember about being little with your brother or sister?"
     },
     {
       "id": "dt1-r-034",
@@ -541,7 +541,7 @@
     {
       "id": "dt1-r-042",
       "cat": "realtalk",
-      "text": "What does it look like to be a good man?"
+      "text": "What does it look like to be a good {man}?"
     },
     {
       "id": "dt1-r-043",
